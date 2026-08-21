@@ -421,4 +421,34 @@
 
 </details>
 
+<details>
+<summary><strong>Bahasa Indonesia</strong></summary>
+
+- [Beranda](https://github.com/Appshines/Voice2Win/wiki/Indonesian)
+- [Memulai](https://github.com/Appshines/Voice2Win/wiki/Indonesian-Getting-Started)
+
+#### Fitur
+
+- [Ucapan ke Teks](https://github.com/Appshines/Voice2Win/wiki/Indonesian-Speech-to-Text)
+- [Transkripsi Waktu Nyata](https://github.com/Appshines/Voice2Win/wiki/Indonesian-Real-Time-Transcription)
+- [Peningkatan AI](https://github.com/Appshines/Voice2Win/wiki/Indonesian-AI-Enhancement)
+- [Perintah Suara](https://github.com/Appshines/Voice2Win/wiki/Indonesian-Voice-Commands)
+- [Perekaman Percakapan](https://github.com/Appshines/Voice2Win/wiki/Indonesian-Conversation-Recording)
+- [Kontrol Jarak Jauh Perangkat Mobile](https://github.com/Appshines/Voice2Win/wiki/Indonesian-Mobile-Device-Remote-Control)
+
+#### Konfigurasi
+
+- [Model AI dan Perangkat Keras](https://github.com/Appshines/Voice2Win/wiki/Indonesian-AI-Models-and-Hardware)
+- [Referensi Pengaturan](https://github.com/Appshines/Voice2Win/wiki/Indonesian-Settings-Reference)
+- [Privasi dan Data](https://github.com/Appshines/Voice2Win/wiki/Indonesian-Privacy-and-Data)
+- [Klien Pendamping](https://github.com/Appshines/Voice2Win/wiki/Indonesian-Companion-Client)
+
+#### Bantuan
+
+- [Pemecahan Masalah](https://github.com/Appshines/Voice2Win/wiki/Indonesian-Troubleshooting)
+- [Memelihara Wiki](https://github.com/Appshines/Voice2Win/wiki/Indonesian-Maintaining-the-Wiki)
+- [Laporkan masalah](https://github.com/Appshines/Voice2Win/issues)
+
+</details>
+
 </details>
