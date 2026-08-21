@@ -65,4 +65,4 @@ If characters are missing, increase **Keyboard simulation delay**. Remote deskto
 
 The recording indicator stays visible above other applications and can use different visualization styles, colors, positions, and sizes. Start and stop sounds can be enabled separately for Speech to Text and Voice Command, with individual sound, duration, and volume settings. Custom synthetic sound presets are also supported.
 
-For text that should appear while you speak, continue with [Real-Time Transcription](https://github.com/Appshines/Voice2Win/wiki/Real-Time-Transcription).
+For text that should appear while you speak, continue with [Real-Time Transcription](https://github.com/Appshines/Voice2Win/wiki/Real%E2%80%90Time-Transcription).
