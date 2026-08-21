@@ -56,7 +56,7 @@ gh repo edit Appshines/Voice2Win --enable-wiki
 
 ## Convenzioni sui contenuti
 
-- Scrivere la documentazione per l'utente in inglese.
+- Raggruppa le pagine per lingua e mantieni etichette coerenti in ciascuna lingua.
 - Mantieni la **Home** breve e indirizza le informazioni dettagliate alle pagine mirate.
 - Aggiorna `_Sidebar.md` ogni volta che una pagina viene aggiunta, rimossa o rinominata.
 - Preferisci descrizioni stabili rispetto a screenshot specifici della versione o nomi di file di download esatti.
@@ -66,5 +66,4 @@ gh repo edit Appshines/Voice2Win --enable-wiki
 - Testare ogni collegamento interno dopo aver rinominato una pagina.
 
 Guida ufficiale di GitHub: [Aggiunta o modifica di pagine wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages).
-
 
