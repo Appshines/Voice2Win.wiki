@@ -511,4 +511,34 @@
 
 </details>
 
+<details>
+<summary><strong>العربية</strong></summary>
+
+- [الصفحة الرئيسية](https://github.com/Appshines/Voice2Win/wiki/Arabic)
+- [البدء](https://github.com/Appshines/Voice2Win/wiki/Arabic-Getting-Started)
+
+#### الميزات
+
+- [تحويل الكلام إلى نص](https://github.com/Appshines/Voice2Win/wiki/Arabic-Speech-to-Text)
+- [النسخ الفوري](https://github.com/Appshines/Voice2Win/wiki/Arabic-Real-Time-Transcription)
+- [تحسين الذكاء الاصطناعي](https://github.com/Appshines/Voice2Win/wiki/Arabic-AI-Enhancement)
+- [أوامر الصوت](https://github.com/Appshines/Voice2Win/wiki/Arabic-Voice-Commands)
+- [تسجيل المحادثة](https://github.com/Appshines/Voice2Win/wiki/Arabic-Conversation-Recording)
+- [التحكم عن بُعد بالجهاز المحمول](https://github.com/Appshines/Voice2Win/wiki/Arabic-Mobile-Device-Remote-Control)
+
+#### الإعداد
+
+- [نماذج الذكاء الاصطناعي والأجهزة](https://github.com/Appshines/Voice2Win/wiki/Arabic-AI-Models-and-Hardware)
+- [مرجع الإعدادات](https://github.com/Appshines/Voice2Win/wiki/Arabic-Settings-Reference)
+- [الخصوصية والبيانات](https://github.com/Appshines/Voice2Win/wiki/Arabic-Privacy-and-Data)
+- [عميل الرفيق](https://github.com/Appshines/Voice2Win/wiki/Arabic-Companion-Client)
+
+#### المساعدة
+
+- [استكشاف الأخطاء وإصلاحها](https://github.com/Appshines/Voice2Win/wiki/Arabic-Troubleshooting)
+- [صيانة Wiki](https://github.com/Appshines/Voice2Win/wiki/Arabic-Maintaining-the-Wiki)
+- [الإبلاغ عن مشكلة](https://github.com/Appshines/Voice2Win/issues)
+
+</details>
+
 </details>
