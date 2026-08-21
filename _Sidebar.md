@@ -361,4 +361,34 @@
 
 </details>
 
+<details>
+<summary><strong>हिन्दी</strong></summary>
+
+- [मुखपृष्ठ](https://github.com/Appshines/Voice2Win/wiki/Hindi)
+- [शुरू करना](https://github.com/Appshines/Voice2Win/wiki/Hindi-Getting-Started)
+
+#### सुविधाएँ
+
+- [स्पीच टू टेक्स्ट](https://github.com/Appshines/Voice2Win/wiki/Hindi-Speech-to-Text)
+- [रियल-टाइम ट्रांसक्रिप्शन](https://github.com/Appshines/Voice2Win/wiki/Hindi-Real-Time-Transcription)
+- [एआई संवर्धन](https://github.com/Appshines/Voice2Win/wiki/Hindi-AI-Enhancement)
+- [वॉइस कमांड](https://github.com/Appshines/Voice2Win/wiki/Hindi-Voice-Commands)
+- [बातचीत रिकॉर्डिंग](https://github.com/Appshines/Voice2Win/wiki/Hindi-Conversation-Recording)
+- [मोबाइल डिवाइस रिमोट कंट्रोल](https://github.com/Appshines/Voice2Win/wiki/Hindi-Mobile-Device-Remote-Control)
+
+#### कॉन्फ़िगरेशन
+
+- [एआई मॉडल और हार्डवेयर](https://github.com/Appshines/Voice2Win/wiki/Hindi-AI-Models-and-Hardware)
+- [सेटिंग्स संदर्भ](https://github.com/Appshines/Voice2Win/wiki/Hindi-Settings-Reference)
+- [गोपनीयता और डेटा](https://github.com/Appshines/Voice2Win/wiki/Hindi-Privacy-and-Data)
+- [साथी ग्राहक](https://github.com/Appshines/Voice2Win/wiki/Hindi-Companion-Client)
+
+#### सहायता
+
+- [समस्या निवारण](https://github.com/Appshines/Voice2Win/wiki/Hindi-Troubleshooting)
+- [विकि बनाए रखना](https://github.com/Appshines/Voice2Win/wiki/Hindi-Maintaining-the-Wiki)
+- [समस्या की रिपोर्ट करें](https://github.com/Appshines/Voice2Win/issues)
+
+</details>
+
 </details>
