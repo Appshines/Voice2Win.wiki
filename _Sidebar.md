@@ -301,4 +301,34 @@
 
 </details>
 
+<details>
+<summary><strong>日本語</strong></summary>
+
+- [ホーム](https://github.com/Appshines/Voice2Win/wiki/Japanese)
+- [はじめに](https://github.com/Appshines/Voice2Win/wiki/Japanese-Getting-Started)
+
+#### 機能
+
+- [音声からテキストへ](https://github.com/Appshines/Voice2Win/wiki/Japanese-Speech-to-Text)
+- [リアルタイム文字起こし](https://github.com/Appshines/Voice2Win/wiki/Japanese-Real-Time-Transcription)
+- [AI 強化](https://github.com/Appshines/Voice2Win/wiki/Japanese-AI-Enhancement)
+- [音声コマンド](https://github.com/Appshines/Voice2Win/wiki/Japanese-Voice-Commands)
+- [会話の録音](https://github.com/Appshines/Voice2Win/wiki/Japanese-Conversation-Recording)
+- [モバイルデバイスのリモートコントロール](https://github.com/Appshines/Voice2Win/wiki/Japanese-Mobile-Device-Remote-Control)
+
+#### 設定
+
+- [AIモデルとハードウェア](https://github.com/Appshines/Voice2Win/wiki/Japanese-AI-Models-and-Hardware)
+- [設定リファレンス](https://github.com/Appshines/Voice2Win/wiki/Japanese-Settings-Reference)
+- [プライバシーとデータ](https://github.com/Appshines/Voice2Win/wiki/Japanese-Privacy-and-Data)
+- [コンパニオンクライアント](https://github.com/Appshines/Voice2Win/wiki/Japanese-Companion-Client)
+
+#### ヘルプ
+
+- [トラブルシューティング](https://github.com/Appshines/Voice2Win/wiki/Japanese-Troubleshooting)
+- [Wikiの維持管理](https://github.com/Appshines/Voice2Win/wiki/Japanese-Maintaining-the-Wiki)
+- [問題を報告](https://github.com/Appshines/Voice2Win/issues)
+
+</details>
+
 </details>
