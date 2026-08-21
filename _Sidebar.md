@@ -241,4 +241,34 @@
 
 </details>
 
+<details>
+<summary><strong>Svenska</strong></summary>
+
+- [Startsida](https://github.com/Appshines/Voice2Win/wiki/Svenska)
+- [Komma igång](https://github.com/Appshines/Voice2Win/wiki/Svenska-Getting-Started)
+
+#### Funktioner
+
+- [Tal till text](https://github.com/Appshines/Voice2Win/wiki/Svenska-Speech-to-Text)
+- [Realtidstranskription](https://github.com/Appshines/Voice2Win/wiki/Svenska-Real-Time-Transcription)
+- [AI-förbättring](https://github.com/Appshines/Voice2Win/wiki/Svenska-AI-Enhancement)
+- [Röstkommandon](https://github.com/Appshines/Voice2Win/wiki/Svenska-Voice-Commands)
+- [Konversationsinspelning](https://github.com/Appshines/Voice2Win/wiki/Svenska-Conversation-Recording)
+- [Fjärrkontroll för mobil enhet](https://github.com/Appshines/Voice2Win/wiki/Svenska-Mobile-Device-Remote-Control)
+
+#### Konfiguration
+
+- [AI-modeller och hårdvara](https://github.com/Appshines/Voice2Win/wiki/Svenska-AI-Models-and-Hardware)
+- [Inställningsreferens](https://github.com/Appshines/Voice2Win/wiki/Svenska-Settings-Reference)
+- [Sekretess och data](https://github.com/Appshines/Voice2Win/wiki/Svenska-Privacy-and-Data)
+- [Companion Client](https://github.com/Appshines/Voice2Win/wiki/Svenska-Companion-Client)
+
+#### Hjälp
+
+- [Felsökning](https://github.com/Appshines/Voice2Win/wiki/Svenska-Troubleshooting)
+- [Underhålla Wiki](https://github.com/Appshines/Voice2Win/wiki/Svenska-Maintaining-the-Wiki)
+- [Rapportera ett problem](https://github.com/Appshines/Voice2Win/issues)
+
+</details>
+
 </details>
