@@ -56,7 +56,7 @@ gh repo edit Appshines/Voice2Win --enable-wiki
 
 ## Konwencje dotyczące treści
 
-- Pisanie dokumentacji użytkownika w języku angielskim.
+- Grupuj strony według języka i zachowuj spójne etykiety w każdym języku.
 - Staraj się, aby **Strona główna** była krótka i kieruj szczegółowe informacje do odpowiednich stron.
 - Aktualizuj `_Sidebar.md` za każdym razem, gdy strona jest dodawana, usuwana lub zmieniana jest jej nazwa.
 - Preferuj stabilne opisy zamiast zrzutów ekranu dotyczących konkretnej wersji lub dokładnych nazw plików do pobrania.
@@ -66,5 +66,4 @@ gh repo edit Appshines/Voice2Win --enable-wiki
 - Przetestuj każdy link wewnętrzny po zmianie nazwy strony.
 
 Oficjalny przewodnik GitHuba: [Dodawanie lub edytowanie stron wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages).
-
 
