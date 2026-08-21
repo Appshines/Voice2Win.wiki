@@ -56,7 +56,7 @@ gh repo edit Appshines/Voice2Win --enable-wiki
 
 ## Konvensi Konten
 
-- Tulis dokumentasi pengguna dalam bahasa Inggris.
+- Kelompokkan halaman berdasarkan bahasa dan gunakan label yang konsisten dalam setiap bahasa.
 - Buat **Home** singkat dan arahkan informasi rinci ke halaman yang fokus.
 - Perbarui `_Sidebar.md` setiap kali halaman ditambahkan, dihapus, atau diganti nama.
 - Lebih baik menggunakan deskripsi yang stabil daripada tangkapan layar versi tertentu atau nama file unduhan yang tepat.
@@ -66,5 +66,4 @@ gh repo edit Appshines/Voice2Win --enable-wiki
 - Uji setiap tautan internal setelah mengganti nama halaman.
 
 Panduan resmi GitHub: [Menambahkan atau mengedit halaman wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages).
-
 
