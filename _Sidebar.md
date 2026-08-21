@@ -331,4 +331,34 @@
 
 </details>
 
+<details>
+<summary><strong>한국어</strong></summary>
+
+- [홈](https://github.com/Appshines/Voice2Win/wiki/Korean)
+- [시작하기](https://github.com/Appshines/Voice2Win/wiki/Korean-Getting-Started)
+
+#### 기능
+
+- [음성 인식](https://github.com/Appshines/Voice2Win/wiki/Korean-Speech-to-Text)
+- [실시간 전사](https://github.com/Appshines/Voice2Win/wiki/Korean-Real-Time-Transcription)
+- [AI 향상](https://github.com/Appshines/Voice2Win/wiki/Korean-AI-Enhancement)
+- [음성 명령](https://github.com/Appshines/Voice2Win/wiki/Korean-Voice-Commands)
+- [대화 녹음](https://github.com/Appshines/Voice2Win/wiki/Korean-Conversation-Recording)
+- [모바일 장치 원격 제어](https://github.com/Appshines/Voice2Win/wiki/Korean-Mobile-Device-Remote-Control)
+
+#### 구성
+
+- [AI 모델과 하드웨어](https://github.com/Appshines/Voice2Win/wiki/Korean-AI-Models-and-Hardware)
+- [설정 참조](https://github.com/Appshines/Voice2Win/wiki/Korean-Settings-Reference)
+- [개인정보 및 데이터](https://github.com/Appshines/Voice2Win/wiki/Korean-Privacy-and-Data)
+- [동반 클라이언트](https://github.com/Appshines/Voice2Win/wiki/Korean-Companion-Client)
+
+#### 도움말
+
+- [문제 해결](https://github.com/Appshines/Voice2Win/wiki/Korean-Troubleshooting)
+- [위키 유지 관리](https://github.com/Appshines/Voice2Win/wiki/Korean-Maintaining-the-Wiki)
+- [문제 신고](https://github.com/Appshines/Voice2Win/issues)
+
+</details>
+
 </details>
