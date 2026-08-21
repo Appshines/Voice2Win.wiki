@@ -56,7 +56,7 @@ gh repo edit Appshines/Voice2Win --enable-wiki
 
 ## İçerik kuralları
 
-- Kullanıcı belgelerini İngilizce yazın. 
+- Sayfaları dile göre gruplandırın ve her dilde tutarlı etiketler kullanın.
 - **Ana Sayfa**yı kısa tutun ve ayrıntılı bilgileri özel sayfalara yönlendirin. 
 - Bir sayfa eklenip, silindiğinde veya yeniden adlandırıldığında `_Sidebar.md`'i güncelleyin. 
 - Sürüm spesifik ekran görüntüleri veya tam indirme dosya adları yerine stabil açıklamaları tercih edin. 
@@ -66,5 +66,4 @@ gh repo edit Appshines/Voice2Win --enable-wiki
 - Bir sayfayı yeniden adlandırdıktan sonra tüm dahili bağlantıları test edin.
 
 GitHub'un resmi rehberi: [Wiki sayfaları ekleme veya düzenleme](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages).
-
 
