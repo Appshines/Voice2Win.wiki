@@ -56,7 +56,7 @@ gh repo edit Appshines/Voice2Win --enable-wiki
 
 ## 内容约定
 
-- 用英语编写用户文档。
+- 按语言对页面进行分组，并在每种语言中使用一致的标签。
 - 保持**主页**简短，将详细信息引导至专门页面。
 - 每当页面被添加、删除或重命名时，更新 `_Sidebar.md`。
 - 优先使用稳定描述，而不是特定版本的截图或精确下载文件名。
@@ -66,5 +66,4 @@ gh repo edit Appshines/Voice2Win --enable-wiki
 - 页面重命名后测试每个内部链接。
 
 GitHub 官方指南：[添加或编辑 wiki 页面](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages)。
-
 
