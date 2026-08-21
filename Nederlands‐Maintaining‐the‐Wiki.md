@@ -56,7 +56,7 @@ gh repo edit Appshines/Voice2Win --enable-wiki
 
 ## Inhoudsconventies
 
-- Schrijven van gebruikersdocumentatie in het Engels.
+- Groepeer pagina's per taal en gebruik binnen elke taal consistente labels.
 - Houd **Home** kort en stuur gedetailleerde informatie naar gerichte pagina's.
 - Update `_Sidebar.md` telkens wanneer een pagina wordt toegevoegd, verwijderd of hernoemd.
 - Geef de voorkeur aan stabiele beschrijvingen boven versiespecifieke schermafbeeldingen of exacte downloadbestandsnamen.
@@ -66,5 +66,4 @@ gh repo edit Appshines/Voice2Win --enable-wiki
 - Test elke interne link na het hernoemen van een pagina.
 
 Officiële gids van GitHub: [Wiki-pagina's toevoegen of bewerken] (https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages).
-
 
