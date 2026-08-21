@@ -481,4 +481,34 @@
 
 </details>
 
+<details>
+<summary><strong>ไทย</strong></summary>
+
+- [หน้าหลัก](https://github.com/Appshines/Voice2Win/wiki/Thai)
+- [การเริ่มต้น](https://github.com/Appshines/Voice2Win/wiki/Thai-Getting-Started)
+
+#### คุณสมบัติ
+
+- [พูดเป็นข้อความ](https://github.com/Appshines/Voice2Win/wiki/Thai-Speech-to-Text)
+- [การถอดเสียงแบบเรียลไทม์](https://github.com/Appshines/Voice2Win/wiki/Thai-Real-Time-Transcription)
+- [การปรับปรุง AI](https://github.com/Appshines/Voice2Win/wiki/Thai-AI-Enhancement)
+- [คำสั่งเสียง](https://github.com/Appshines/Voice2Win/wiki/Thai-Voice-Commands)
+- [การบันทึกการสนทนา](https://github.com/Appshines/Voice2Win/wiki/Thai-Conversation-Recording)
+- [การควบคุมอุปกรณ์มือถือระยะไกล](https://github.com/Appshines/Voice2Win/wiki/Thai-Mobile-Device-Remote-Control)
+
+#### การกำหนดค่า
+
+- [โมเดล AI และฮาร์ดแวร์](https://github.com/Appshines/Voice2Win/wiki/Thai-AI-Models-and-Hardware)
+- [การอ้างอิงการตั้งค่า](https://github.com/Appshines/Voice2Win/wiki/Thai-Settings-Reference)
+- [ความเป็นส่วนตัวและข้อมูล](https://github.com/Appshines/Voice2Win/wiki/Thai-Privacy-and-Data)
+- [ไคลเอนต์ Companion](https://github.com/Appshines/Voice2Win/wiki/Thai-Companion-Client)
+
+#### วิธีใช้
+
+- [การแก้ไขปัญหา](https://github.com/Appshines/Voice2Win/wiki/Thai-Troubleshooting)
+- [การดูแล Wiki](https://github.com/Appshines/Voice2Win/wiki/Thai-Maintaining-the-Wiki)
+- [รายงานปัญหา](https://github.com/Appshines/Voice2Win/issues)
+
+</details>
+
 </details>
