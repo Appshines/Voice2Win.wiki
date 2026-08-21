@@ -6,7 +6,7 @@
 #### Features
 
 - [Speech to Text](https://github.com/Appshines/Voice2Win/wiki/Speech-to-Text)
-- [Real-Time Transcription](https://github.com/Appshines/Voice2Win/wiki/Real-Time-Transcription)
+- [Real-Time Transcription](https://github.com/Appshines/Voice2Win/wiki/Real%E2%80%90Time-Transcription)
 - [AI Enhancement](https://github.com/Appshines/Voice2Win/wiki/AI-Enhancement)
 - [Voice Commands](https://github.com/Appshines/Voice2Win/wiki/Voice-Commands)
 - [Conversation Recording](https://github.com/Appshines/Voice2Win/wiki/Conversation-Recording)
