@@ -571,4 +571,34 @@
 
 </details>
 
+<details>
+<summary><strong>Русский</strong></summary>
+
+- [Главная](https://github.com/Appshines/Voice2Win/wiki/Russian)
+- [Начало работы](https://github.com/Appshines/Voice2Win/wiki/Russian-Getting-Started)
+
+#### Возможности
+
+- [Речь в текст](https://github.com/Appshines/Voice2Win/wiki/Russian-Speech-to-Text)
+- [Транскрипция в реальном времени](https://github.com/Appshines/Voice2Win/wiki/Russian-Real-Time-Transcription)
+- [Улучшение ИИ](https://github.com/Appshines/Voice2Win/wiki/Russian-AI-Enhancement)
+- [Голосовые команды](https://github.com/Appshines/Voice2Win/wiki/Russian-Voice-Commands)
+- [Запись разговора](https://github.com/Appshines/Voice2Win/wiki/Russian-Conversation-Recording)
+- [Удалённое управление мобильным устройством](https://github.com/Appshines/Voice2Win/wiki/Russian-Mobile-Device-Remote-Control)
+
+#### Настройка
+
+- [Модели ИИ и оборудование](https://github.com/Appshines/Voice2Win/wiki/Russian-AI-Models-and-Hardware)
+- [Справка по настройкам](https://github.com/Appshines/Voice2Win/wiki/Russian-Settings-Reference)
+- [Конфиденциальность и данные](https://github.com/Appshines/Voice2Win/wiki/Russian-Privacy-and-Data)
+- [Клиент Companion](https://github.com/Appshines/Voice2Win/wiki/Russian-Companion-Client)
+
+#### Справка
+
+- [Устранение неполадок](https://github.com/Appshines/Voice2Win/wiki/Russian-Troubleshooting)
+- [Поддержка Вики](https://github.com/Appshines/Voice2Win/wiki/Russian-Maintaining-the-Wiki)
+- [Сообщить о проблеме](https://github.com/Appshines/Voice2Win/issues)
+
+</details>
+
 </details>
