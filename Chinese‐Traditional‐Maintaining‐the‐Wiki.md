@@ -56,7 +56,7 @@ gh repo edit Appshines/Voice2Win --enable-wiki
 
 ## 內容約定
 
-- 用英文撰寫使用者文件。
+- 依語言將頁面分組，並在每種語言中使用一致的標籤。
 - 保持 **首頁** 簡短，將詳細資訊導向專注頁面。
 - 每當新增、刪除或重命名頁面時，更新 `_Sidebar.md`。
 - 優先使用穩定的描述，而非特定版本的截圖或精確的下載檔名。
@@ -66,5 +66,4 @@ gh repo edit Appshines/Voice2Win --enable-wiki
 - 重命名頁面後，測試每個內部連結。
 
 GitHub 官方指南：[新增或編輯維基頁面](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages)。
-
 
