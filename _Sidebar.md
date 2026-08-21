@@ -391,4 +391,34 @@
 
 </details>
 
+<details>
+<summary><strong>繁體中文</strong></summary>
+
+- [首頁](https://github.com/Appshines/Voice2Win/wiki/Chinese-Traditional)
+- [入門指南](https://github.com/Appshines/Voice2Win/wiki/Chinese-Traditional-Getting-Started)
+
+#### 功能
+
+- [語音轉文字](https://github.com/Appshines/Voice2Win/wiki/Chinese-Traditional-Speech-to-Text)
+- [即時轉錄](https://github.com/Appshines/Voice2Win/wiki/Chinese-Traditional-Real-Time-Transcription)
+- [AI 增強](https://github.com/Appshines/Voice2Win/wiki/Chinese-Traditional-AI-Enhancement)
+- [語音指令](https://github.com/Appshines/Voice2Win/wiki/Chinese-Traditional-Voice-Commands)
+- [會話錄音](https://github.com/Appshines/Voice2Win/wiki/Chinese-Traditional-Conversation-Recording)
+- [行動裝置遠端控制](https://github.com/Appshines/Voice2Win/wiki/Chinese-Traditional-Mobile-Device-Remote-Control)
+
+#### 設定
+
+- [AI 模型與硬體](https://github.com/Appshines/Voice2Win/wiki/Chinese-Traditional-AI-Models-and-Hardware)
+- [設定參考](https://github.com/Appshines/Voice2Win/wiki/Chinese-Traditional-Settings-Reference)
+- [隱私與資料](https://github.com/Appshines/Voice2Win/wiki/Chinese-Traditional-Privacy-and-Data)
+- [Companion 客戶端](https://github.com/Appshines/Voice2Win/wiki/Chinese-Traditional-Companion-Client)
+
+#### 說明
+
+- [疑難排解](https://github.com/Appshines/Voice2Win/wiki/Chinese-Traditional-Troubleshooting)
+- [維護維基](https://github.com/Appshines/Voice2Win/wiki/Chinese-Traditional-Maintaining-the-Wiki)
+- [回報問題](https://github.com/Appshines/Voice2Win/issues)
+
+</details>
+
 </details>
