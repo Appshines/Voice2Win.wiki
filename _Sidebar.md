@@ -541,4 +541,34 @@
 
 </details>
 
+<details>
+<summary><strong>Türkçe</strong></summary>
+
+- [Ana sayfa](https://github.com/Appshines/Voice2Win/wiki/Turkce)
+- [Başlarken](https://github.com/Appshines/Voice2Win/wiki/Turkce-Getting-Started)
+
+#### Özellikler
+
+- [Konuşmayı Metne Çevirme](https://github.com/Appshines/Voice2Win/wiki/Turkce-Speech-to-Text)
+- [Gerçek Zamanlı Transkripsiyon](https://github.com/Appshines/Voice2Win/wiki/Turkce-Real-Time-Transcription)
+- [Yapay Zeka Geliştirme](https://github.com/Appshines/Voice2Win/wiki/Turkce-AI-Enhancement)
+- [Sesli Komutlar](https://github.com/Appshines/Voice2Win/wiki/Turkce-Voice-Commands)
+- [Konuşma Kaydı](https://github.com/Appshines/Voice2Win/wiki/Turkce-Conversation-Recording)
+- [Mobil Cihaz Uzaktan Kontrol](https://github.com/Appshines/Voice2Win/wiki/Turkce-Mobile-Device-Remote-Control)
+
+#### Yapılandırma
+
+- [Yapay Zeka Modelleri ve Donanım](https://github.com/Appshines/Voice2Win/wiki/Turkce-AI-Models-and-Hardware)
+- [Ayarlar Referansı](https://github.com/Appshines/Voice2Win/wiki/Turkce-Settings-Reference)
+- [Gizlilik ve Veri](https://github.com/Appshines/Voice2Win/wiki/Turkce-Privacy-and-Data)
+- [Yardımcı İstemci](https://github.com/Appshines/Voice2Win/wiki/Turkce-Companion-Client)
+
+#### Yardım
+
+- [Sorun Giderme](https://github.com/Appshines/Voice2Win/wiki/Turkce-Troubleshooting)
+- [Wiki'yi Sürdürme](https://github.com/Appshines/Voice2Win/wiki/Turkce-Maintaining-the-Wiki)
+- [Sorun bildir](https://github.com/Appshines/Voice2Win/issues)
+
+</details>
+
 </details>
