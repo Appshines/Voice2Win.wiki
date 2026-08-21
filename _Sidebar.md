@@ -91,4 +91,34 @@
 
 </details>
 
+<details>
+<summary><strong>Français</strong></summary>
+
+- [Accueil](https://github.com/Appshines/Voice2Win/wiki/Francais)
+- [Premiers pas](https://github.com/Appshines/Voice2Win/wiki/Francais-Premiers-pas)
+
+#### Fonctionnalités
+
+- [Dictée vocale](https://github.com/Appshines/Voice2Win/wiki/Francais-Dictee-vocale)
+- [Transcription en temps réel](https://github.com/Appshines/Voice2Win/wiki/Francais-Transcription-en-temps-reel)
+- [Amélioration par IA](https://github.com/Appshines/Voice2Win/wiki/Francais-Amelioration-par-IA)
+- [Commandes vocales](https://github.com/Appshines/Voice2Win/wiki/Francais-Commandes-vocales)
+- [Enregistrement de conversation](https://github.com/Appshines/Voice2Win/wiki/Francais-Enregistrement-de-conversation)
+- [Télécommande mobile](https://github.com/Appshines/Voice2Win/wiki/Francais-Telecommande-mobile)
+
+#### Configuration
+
+- [Modèles d'IA et matériel](https://github.com/Appshines/Voice2Win/wiki/Francais-Modeles-IA-et-materiel)
+- [Référence des paramètres](https://github.com/Appshines/Voice2Win/wiki/Francais-Reference-des-parametres)
+- [Confidentialité et données](https://github.com/Appshines/Voice2Win/wiki/Francais-Confidentialite-et-donnees)
+- [Client compagnon](https://github.com/Appshines/Voice2Win/wiki/Francais-Client-compagnon)
+
+#### Aide
+
+- [Dépannage](https://github.com/Appshines/Voice2Win/wiki/Francais-Depannage)
+- [Maintenance du wiki](https://github.com/Appshines/Voice2Win/wiki/Francais-Maintenance-du-wiki)
+- [Signaler un problème](https://github.com/Appshines/Voice2Win/issues)
+
+</details>
+
 </details>
