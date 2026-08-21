@@ -211,4 +211,34 @@
 
 </details>
 
+<details>
+<summary><strong>Polski</strong></summary>
+
+- [Strona główna](https://github.com/Appshines/Voice2Win/wiki/Polski)
+- [Pierwsze kroki](https://github.com/Appshines/Voice2Win/wiki/Polski-Getting-Started)
+
+#### Funkcje
+
+- [Mowa na tekst](https://github.com/Appshines/Voice2Win/wiki/Polski-Speech-to-Text)
+- [Transkrypcja w czasie rzeczywistym](https://github.com/Appshines/Voice2Win/wiki/Polski-Real-Time-Transcription)
+- [Ulepszenie AI](https://github.com/Appshines/Voice2Win/wiki/Polski-AI-Enhancement)
+- [Polecenia głosowe](https://github.com/Appshines/Voice2Win/wiki/Polski-Voice-Commands)
+- [Nagrywanie rozmów](https://github.com/Appshines/Voice2Win/wiki/Polski-Conversation-Recording)
+- [Zdalne sterowanie urządzeniem mobilnym](https://github.com/Appshines/Voice2Win/wiki/Polski-Mobile-Device-Remote-Control)
+
+#### Konfiguracja
+
+- [Modele i sprzęt AI](https://github.com/Appshines/Voice2Win/wiki/Polski-AI-Models-and-Hardware)
+- [Ustawienia — odniesienie](https://github.com/Appshines/Voice2Win/wiki/Polski-Settings-Reference)
+- [Prywatność i dane](https://github.com/Appshines/Voice2Win/wiki/Polski-Privacy-and-Data)
+- [Klient towarzyszący](https://github.com/Appshines/Voice2Win/wiki/Polski-Companion-Client)
+
+#### Pomoc
+
+- [Rozwiązywanie problemów](https://github.com/Appshines/Voice2Win/wiki/Polski-Troubleshooting)
+- [Utrzymanie Wiki](https://github.com/Appshines/Voice2Win/wiki/Polski-Maintaining-the-Wiki)
+- [Zgłoś problem](https://github.com/Appshines/Voice2Win/issues)
+
+</details>
+
 </details>
