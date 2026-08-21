@@ -78,7 +78,7 @@ On Linux, the **Global keyboard shortcuts & text insertion** status reports whet
 - Configure block window, hop, overlap, stability, silence, and sentence-repair values.
 - Configure stream runtime, Fast or Accurate model, sentence refinement window, and cached stream models.
 
-See [Real-Time Transcription](https://github.com/Appshines/Voice2Win/wiki/Real-Time-Transcription) for detailed effects and defaults.
+See [Real-Time Transcription](https://github.com/Appshines/Voice2Win/wiki/Real%E2%80%90Time-Transcription) for detailed effects and defaults.
 
 ## AI Models
 
