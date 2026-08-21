@@ -56,7 +56,7 @@ gh repo edit Appshines/Voice2Win --enable-wiki
 
 ## Innehållskonventioner
 
-- Skriva användardokumentation på engelska.
+- Gruppera sidor efter språk och använd konsekventa etiketter inom varje språk.
 - Håll **Hem** kort och dirigera detaljerad information till fokuserade sidor.
 - Uppdatera `_Sidebar.md` när en sida läggs till, tas bort eller byter namn.
 - Föredrar stabila beskrivningar framför versionsspecifika skärmdumpar eller exakta nedladdningsfilnamn.
@@ -66,5 +66,4 @@ gh repo edit Appshines/Voice2Win --enable-wiki
 - Testa alla interna länkar efter att du har bytt namn på en sida.
 
 GitHubs officiella guide: [Lägga till eller redigera wiki-sidor](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages).
-
 
