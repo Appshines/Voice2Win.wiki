@@ -1,4 +1,8 @@
-## English
+<details open>
+<summary><strong>Languages</strong></summary>
+
+<details>
+<summary><strong>English</strong></summary>
 
 - [Home](https://github.com/Appshines/Voice2Win/wiki/Home)
 - [Getting Started](https://github.com/Appshines/Voice2Win/wiki/Getting-Started)
@@ -25,7 +29,10 @@
 - [Maintaining the Wiki](https://github.com/Appshines/Voice2Win/wiki/Maintaining-the-Wiki)
 - [Report an Issue](https://github.com/Appshines/Voice2Win/issues)
 
-## Deutsch
+</details>
+
+<details>
+<summary><strong>Deutsch</strong></summary>
 
 - [Startseite](https://github.com/Appshines/Voice2Win/wiki/Deutsch)
 - [Erste Schritte](https://github.com/Appshines/Voice2Win/wiki/Deutsch-Erste-Schritte)
@@ -51,3 +58,7 @@
 - [Problembehandlung](https://github.com/Appshines/Voice2Win/wiki/Deutsch-Problembehandlung)
 - [Wiki pflegen](https://github.com/Appshines/Voice2Win/wiki/Deutsch-Wiki-pflegen)
 - [Problem melden](https://github.com/Appshines/Voice2Win/issues)
+
+</details>
+
+</details>
