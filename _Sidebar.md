@@ -271,4 +271,34 @@
 
 </details>
 
+<details>
+<summary><strong>简体中文</strong></summary>
+
+- [首页](https://github.com/Appshines/Voice2Win/wiki/Chinese-Simplified)
+- [入门](https://github.com/Appshines/Voice2Win/wiki/Chinese-Simplified-Getting-Started)
+
+#### 功能
+
+- [语音转文字](https://github.com/Appshines/Voice2Win/wiki/Chinese-Simplified-Speech-to-Text)
+- [实时转录](https://github.com/Appshines/Voice2Win/wiki/Chinese-Simplified-Real-Time-Transcription)
+- [AI 增强](https://github.com/Appshines/Voice2Win/wiki/Chinese-Simplified-AI-Enhancement)
+- [语音命令](https://github.com/Appshines/Voice2Win/wiki/Chinese-Simplified-Voice-Commands)
+- [会话录音](https://github.com/Appshines/Voice2Win/wiki/Chinese-Simplified-Conversation-Recording)
+- [移动设备远程控制](https://github.com/Appshines/Voice2Win/wiki/Chinese-Simplified-Mobile-Device-Remote-Control)
+
+#### 配置
+
+- [人工智能模型与硬件](https://github.com/Appshines/Voice2Win/wiki/Chinese-Simplified-AI-Models-and-Hardware)
+- [设置参考](https://github.com/Appshines/Voice2Win/wiki/Chinese-Simplified-Settings-Reference)
+- [隐私与数据](https://github.com/Appshines/Voice2Win/wiki/Chinese-Simplified-Privacy-and-Data)
+- [伴侣客户端](https://github.com/Appshines/Voice2Win/wiki/Chinese-Simplified-Companion-Client)
+
+#### 帮助
+
+- [故障排除](https://github.com/Appshines/Voice2Win/wiki/Chinese-Simplified-Troubleshooting)
+- [维护 Wiki](https://github.com/Appshines/Voice2Win/wiki/Chinese-Simplified-Maintaining-the-Wiki)
+- [报告问题](https://github.com/Appshines/Voice2Win/issues)
+
+</details>
+
 </details>
