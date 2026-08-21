@@ -61,4 +61,34 @@
 
 </details>
 
+<details>
+<summary><strong>Español</strong></summary>
+
+- [Inicio](https://github.com/Appshines/Voice2Win/wiki/Espanol)
+- [Primeros pasos](https://github.com/Appshines/Voice2Win/wiki/Espanol-Primeros-pasos)
+
+#### Funciones
+
+- [Voz a texto](https://github.com/Appshines/Voice2Win/wiki/Espanol-Voz-a-texto)
+- [Transcripción en tiempo real](https://github.com/Appshines/Voice2Win/wiki/Espanol-Transcripcion-en-tiempo-real)
+- [Mejora con IA](https://github.com/Appshines/Voice2Win/wiki/Espanol-Mejora-con-IA)
+- [Comandos de voz](https://github.com/Appshines/Voice2Win/wiki/Espanol-Comandos-de-voz)
+- [Grabación de conversaciones](https://github.com/Appshines/Voice2Win/wiki/Espanol-Grabacion-de-conversaciones)
+- [Control remoto con dispositivo móvil](https://github.com/Appshines/Voice2Win/wiki/Espanol-Control-remoto-con-dispositivo-movil)
+
+#### Configuración
+
+- [Modelos de IA y hardware](https://github.com/Appshines/Voice2Win/wiki/Espanol-Modelos-de-IA-y-hardware)
+- [Referencia de ajustes](https://github.com/Appshines/Voice2Win/wiki/Espanol-Referencia-de-ajustes)
+- [Privacidad y datos](https://github.com/Appshines/Voice2Win/wiki/Espanol-Privacidad-y-datos)
+- [Cliente complementario](https://github.com/Appshines/Voice2Win/wiki/Espanol-Cliente-complementario)
+
+#### Ayuda
+
+- [Solución de problemas](https://github.com/Appshines/Voice2Win/wiki/Espanol-Solucion-de-problemas)
+- [Mantenimiento del wiki](https://github.com/Appshines/Voice2Win/wiki/Espanol-Mantenimiento-del-wiki)
+- [Informar de un problema](https://github.com/Appshines/Voice2Win/issues)
+
+</details>
+
 </details>
