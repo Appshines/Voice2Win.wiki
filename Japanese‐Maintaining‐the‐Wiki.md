@@ -56,7 +56,7 @@ gh repo edit Appshines/Voice2Win --enable-wiki
 
 ## コンテンツの規約
 
-- ユーザードキュメントを英語で作成する。
+- ページを言語ごとにまとめ、各言語内で一貫したラベルを使用します。
 - **ホーム**は簡潔に保ち、詳細情報は専用ページに誘導する。
 - ページを追加、削除、または名前変更するたびに `_Sidebar.md` を更新する。
 - バージョン固有のスクリーンショットや正確なダウンロードファイル名よりも安定した説明を優先する。
@@ -66,5 +66,4 @@ gh repo edit Appshines/Voice2Win --enable-wiki
 - ページ名を変更した後は内部リンクをすべてテストする。
 
 GitHubの公式ガイド：[Wikiページの追加または編集](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages)。
-
 
