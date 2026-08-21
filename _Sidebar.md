@@ -181,4 +181,34 @@
 
 </details>
 
+<details>
+<summary><strong>Nederlands</strong></summary>
+
+- [Start](https://github.com/Appshines/Voice2Win/wiki/Nederlands)
+- [Aan de slag](https://github.com/Appshines/Voice2Win/wiki/Nederlands-Getting-Started)
+
+#### Functies
+
+- [Spraak naar tekst](https://github.com/Appshines/Voice2Win/wiki/Nederlands-Speech-to-Text)
+- [Realtime transcriptie](https://github.com/Appshines/Voice2Win/wiki/Nederlands-Real-Time-Transcription)
+- [AI-verbetering](https://github.com/Appshines/Voice2Win/wiki/Nederlands-AI-Enhancement)
+- [Spraakopdrachten](https://github.com/Appshines/Voice2Win/wiki/Nederlands-Voice-Commands)
+- [Gesprek opnemen](https://github.com/Appshines/Voice2Win/wiki/Nederlands-Conversation-Recording)
+- [Afstandsbediening voor mobiel apparaat](https://github.com/Appshines/Voice2Win/wiki/Nederlands-Mobile-Device-Remote-Control)
+
+#### Configuratie
+
+- [AI-modellen en hardware](https://github.com/Appshines/Voice2Win/wiki/Nederlands-AI-Models-and-Hardware)
+- [Instellingenreferentie](https://github.com/Appshines/Voice2Win/wiki/Nederlands-Settings-Reference)
+- [Privacy en gegevens](https://github.com/Appshines/Voice2Win/wiki/Nederlands-Privacy-and-Data)
+- [Begeleidende klant](https://github.com/Appshines/Voice2Win/wiki/Nederlands-Companion-Client)
+
+#### Help
+
+- [Problemen oplossen](https://github.com/Appshines/Voice2Win/wiki/Nederlands-Troubleshooting)
+- [Onderhoud van de Wiki](https://github.com/Appshines/Voice2Win/wiki/Nederlands-Maintaining-the-Wiki)
+- [Probleem melden](https://github.com/Appshines/Voice2Win/issues)
+
+</details>
+
 </details>
