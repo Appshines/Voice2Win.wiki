@@ -121,4 +121,34 @@
 
 </details>
 
+<details>
+<summary><strong>Português (Brasil)</strong></summary>
+
+- [Início](https://github.com/Appshines/Voice2Win/wiki/Portugues-Brasil)
+- [Primeiros passos](https://github.com/Appshines/Voice2Win/wiki/Portugues-Brasil-Getting-Started)
+
+#### Recursos
+
+- [Fala para texto](https://github.com/Appshines/Voice2Win/wiki/Portugues-Brasil-Speech-to-Text)
+- [Transcrição em tempo real](https://github.com/Appshines/Voice2Win/wiki/Portugues-Brasil-Real-Time-Transcription)
+- [Aprimoramento de IA](https://github.com/Appshines/Voice2Win/wiki/Portugues-Brasil-AI-Enhancement)
+- [Comandos de voz](https://github.com/Appshines/Voice2Win/wiki/Portugues-Brasil-Voice-Commands)
+- [Gravação de conversa](https://github.com/Appshines/Voice2Win/wiki/Portugues-Brasil-Conversation-Recording)
+- [Controle remoto de dispositivo móvel](https://github.com/Appshines/Voice2Win/wiki/Portugues-Brasil-Mobile-Device-Remote-Control)
+
+#### Configuração
+
+- [Modelos e hardware de IA](https://github.com/Appshines/Voice2Win/wiki/Portugues-Brasil-AI-Models-and-Hardware)
+- [Referência de configurações](https://github.com/Appshines/Voice2Win/wiki/Portugues-Brasil-Settings-Reference)
+- [Privacidade e dados](https://github.com/Appshines/Voice2Win/wiki/Portugues-Brasil-Privacy-and-Data)
+- [Cliente complementar](https://github.com/Appshines/Voice2Win/wiki/Portugues-Brasil-Companion-Client)
+
+#### Ajuda
+
+- [Solução de problemas](https://github.com/Appshines/Voice2Win/wiki/Portugues-Brasil-Troubleshooting)
+- [Manutenção do wiki](https://github.com/Appshines/Voice2Win/wiki/Portugues-Brasil-Maintaining-the-Wiki)
+- [Relatar um problema](https://github.com/Appshines/Voice2Win/issues)
+
+</details>
+
 </details>
