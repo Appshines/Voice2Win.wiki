@@ -451,4 +451,34 @@
 
 </details>
 
+<details>
+<summary><strong>Tiếng Việt</strong></summary>
+
+- [Trang chủ](https://github.com/Appshines/Voice2Win/wiki/Vietnamese)
+- [Bắt đầu](https://github.com/Appshines/Voice2Win/wiki/Vietnamese-Getting-Started)
+
+#### Tính năng
+
+- [Chuyển Giọng Nói Thành Văn Bản](https://github.com/Appshines/Voice2Win/wiki/Vietnamese-Speech-to-Text)
+- [Chuyển Văn Bản Thời Gian Thực](https://github.com/Appshines/Voice2Win/wiki/Vietnamese-Real-Time-Transcription)
+- [Tăng cường AI](https://github.com/Appshines/Voice2Win/wiki/Vietnamese-AI-Enhancement)
+- [Lệnh Giọng Nói](https://github.com/Appshines/Voice2Win/wiki/Vietnamese-Voice-Commands)
+- [Ghi âm Cuộc trò chuyện](https://github.com/Appshines/Voice2Win/wiki/Vietnamese-Conversation-Recording)
+- [Điều Khiển Từ Xa Thiết Bị Di Động](https://github.com/Appshines/Voice2Win/wiki/Vietnamese-Mobile-Device-Remote-Control)
+
+#### Cấu hình
+
+- [Mô Hình AI và Phần Cứng](https://github.com/Appshines/Voice2Win/wiki/Vietnamese-AI-Models-and-Hardware)
+- [Tham Khảo Cài Đặt](https://github.com/Appshines/Voice2Win/wiki/Vietnamese-Settings-Reference)
+- [Quyền riêng tư và Dữ liệu](https://github.com/Appshines/Voice2Win/wiki/Vietnamese-Privacy-and-Data)
+- [Ứng dụng Hỗ trợ (Companion Client)](https://github.com/Appshines/Voice2Win/wiki/Vietnamese-Companion-Client)
+
+#### Trợ giúp
+
+- [Khắc phục sự cố](https://github.com/Appshines/Voice2Win/wiki/Vietnamese-Troubleshooting)
+- [Duy trì Wiki](https://github.com/Appshines/Voice2Win/wiki/Vietnamese-Maintaining-the-Wiki)
+- [Báo cáo sự cố](https://github.com/Appshines/Voice2Win/issues)
+
+</details>
+
 </details>
