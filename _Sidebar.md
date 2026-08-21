@@ -151,4 +151,34 @@
 
 </details>
 
+<details>
+<summary><strong>Italiano</strong></summary>
+
+- [Home](https://github.com/Appshines/Voice2Win/wiki/Italiano)
+- [Per iniziare](https://github.com/Appshines/Voice2Win/wiki/Italiano-Getting-Started)
+
+#### Funzionalità
+
+- [Discorso al testo](https://github.com/Appshines/Voice2Win/wiki/Italiano-Speech-to-Text)
+- [Trascrizione in tempo reale](https://github.com/Appshines/Voice2Win/wiki/Italiano-Real-Time-Transcription)
+- [Miglioramento dell'intelligenza artificiale](https://github.com/Appshines/Voice2Win/wiki/Italiano-AI-Enhancement)
+- [Comandi vocali](https://github.com/Appshines/Voice2Win/wiki/Italiano-Voice-Commands)
+- [Registrazione delle conversazioni](https://github.com/Appshines/Voice2Win/wiki/Italiano-Conversation-Recording)
+- [Controllo remoto del dispositivo mobile](https://github.com/Appshines/Voice2Win/wiki/Italiano-Mobile-Device-Remote-Control)
+
+#### Configurazione
+
+- [Modelli e hardware IA](https://github.com/Appshines/Voice2Win/wiki/Italiano-AI-Models-and-Hardware)
+- [Riferimento alle impostazioni](https://github.com/Appshines/Voice2Win/wiki/Italiano-Settings-Reference)
+- [Privacy e dati](https://github.com/Appshines/Voice2Win/wiki/Italiano-Privacy-and-Data)
+- [Cliente associato](https://github.com/Appshines/Voice2Win/wiki/Italiano-Companion-Client)
+
+#### Aiuto
+
+- [Risoluzione dei problemi](https://github.com/Appshines/Voice2Win/wiki/Italiano-Troubleshooting)
+- [Mantenimento del Wiki](https://github.com/Appshines/Voice2Win/wiki/Italiano-Maintaining-the-Wiki)
+- [Segnala un problema](https://github.com/Appshines/Voice2Win/issues)
+
+</details>
+
 </details>
