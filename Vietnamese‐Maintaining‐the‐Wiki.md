@@ -56,7 +56,7 @@ gh repo edit Appshines/Voice2Win --enable-wiki
 
 ## Quy ước về nội dung
 
-- Viết tài liệu hướng dẫn người dùng bằng tiếng Anh.  
+- Nhóm các trang theo ngôn ngữ và sử dụng nhãn nhất quán trong từng ngôn ngữ.
 - Giữ **Trang Chủ** ngắn gọn và chuyển thông tin chi tiết sang các trang chuyên sâu.  
 - Cập nhật `_Sidebar.md` mỗi khi một trang được thêm, xóa hoặc đổi tên.  
 - Ưu tiên mô tả ổn định hơn là ảnh chụp màn hình theo phiên bản hoặc tên tệp tải xuống chính xác.  
@@ -66,5 +66,4 @@ gh repo edit Appshines/Voice2Win --enable-wiki
 - Kiểm tra tất cả các liên kết nội bộ sau khi đổi tên trang.
 
 Hướng dẫn chính thức của GitHub: [Thêm hoặc chỉnh sửa trang wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages).
-
 
