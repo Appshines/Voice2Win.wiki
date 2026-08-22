@@ -601,4 +601,34 @@
 
 </details>
 
+<details>
+<summary><strong>Українська</strong></summary>
+
+- [Головна](https://github.com/Appshines/Voice2Win/wiki/Ukrainian)
+- [Початок роботи](https://github.com/Appshines/Voice2Win/wiki/Ukrainian-Getting-Started)
+
+#### Функції
+
+- [Перетворення мовлення на текст](https://github.com/Appshines/Voice2Win/wiki/Ukrainian-Speech-to-Text)
+- [Транскрипція в реальному часі](https://github.com/Appshines/Voice2Win/wiki/Ukrainian-Real-Time-Transcription)
+- [Покращення за допомогою ШІ](https://github.com/Appshines/Voice2Win/wiki/Ukrainian-AI-Enhancement)
+- [Голосові команди](https://github.com/Appshines/Voice2Win/wiki/Ukrainian-Voice-Commands)
+- [Запис розмови](https://github.com/Appshines/Voice2Win/wiki/Ukrainian-Conversation-Recording)
+- [Дистанційне керування мобільним пристроєм](https://github.com/Appshines/Voice2Win/wiki/Ukrainian-Mobile-Device-Remote-Control)
+
+#### Налаштування
+
+- [Моделі ШІ та обладнання](https://github.com/Appshines/Voice2Win/wiki/Ukrainian-AI-Models-and-Hardware)
+- [Довідка з налаштувань](https://github.com/Appshines/Voice2Win/wiki/Ukrainian-Settings-Reference)
+- [Конфіденційність та дані](https://github.com/Appshines/Voice2Win/wiki/Ukrainian-Privacy-and-Data)
+- [Клієнт-компаньйон](https://github.com/Appshines/Voice2Win/wiki/Ukrainian-Companion-Client)
+
+#### Довідка
+
+- [Усунення несправностей](https://github.com/Appshines/Voice2Win/wiki/Ukrainian-Troubleshooting)
+- [Підтримка вікі](https://github.com/Appshines/Voice2Win/wiki/Ukrainian-Maintaining-the-Wiki)
+- [Повідомити про проблему](https://github.com/Appshines/Voice2Win/issues)
+
+</details>
+
 </details>
